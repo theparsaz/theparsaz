@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>نمونه کار | theparsaz</title>
+<style>
+:root{--bg:#07111e;--panel:#0b1727;--panel2:#101e30;--green:#55f29a;--green2:#24c978;--text:#dce8f4;--muted:#8fa4ba;--line:#1d3448}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 20% 0%,#0b2034 0,transparent 42%),var(--bg);color:var(--text);font-family:Consolas,"Courier New",monospace}
+a{color:var(--green);text-decoration:none}
+a:hover{color:#a4ffd0}
+header{position:sticky;top:0;z-index:10;background:rgba(7,17,30,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{max-width:1100px;margin:auto;padding:16px 22px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.brand{font-weight:bold;letter-spacing:1px;color:var(--green);font-size:1.1rem}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{font-size:.9rem;color:var(--muted);transition:.2s}
+nav a:hover,nav a.active{color:var(--green)}
+main{max-width:1100px;margin:auto;padding:30px 22px 80px}
+.eyebrow{color:var(--green);font-size:.88rem}
+h1{font-size:clamp(2rem,5vw,3.5rem);margin:14px 0;color:#f1f7ff;letter-spacing:-1px}
+.lead{color:var(--muted);font-size:1.05rem}
+.terminal-line{color:var(--green);margin-top:25px}
+.cursor{display:inline-block;width:9px;height:1em;background:var(--green);vertical-align:-2px;animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+section{margin:55px 0;scroll-margin-top:90px}
+.section-title{font-size:1.5rem;color:var(--green);margin-bottom:18px}
+.panel{background:linear-gradient(180deg,var(--panel),#081421);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 14px 35px #0002}
+.dot{width:9px;height:9px;border-radius:50%;background:#31516b}
+footer{text-align:center;color:#61788e;border-top:1px solid var(--line);padding:25px 10px;font-size:.8rem}
+@media(max-width:720px){.nav{padding:14px 16px;align-items:flex-start}.nav{flex-direction:column}nav{gap:14px}main{padding:24px 16px 60px}.panel{padding:18px}}
+.ltr{direction:ltr;text-align:right}
+.page-head{padding:45px 0 5px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.work-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.work-card{display:flex;flex-direction:column;gap:14px;background:linear-gradient(180deg,var(--panel),#081421);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 14px 35px #0002;transition:.2s}
+.work-card:hover{border-color:#3a8865}
+.work-head{display:flex;align-items:center;gap:7px;padding-bottom:14px;border-bottom:1px solid #203649}
+.work-title{margin-right:auto;color:#7792a9;font-size:.72rem;letter-spacing:.4px;direction:ltr}
+.work-card h3{margin:0;color:#eaf5ff;font-size:1.2rem}
+.work-card p{margin:0;color:var(--muted);font-size:.92rem;line-height:1.9}
+.work-tags{display:flex;gap:8px;flex-wrap:wrap}
+.work-tag{font-size:.72rem;color:var(--green);border:1px solid #1d4b39;background:#0c241d;border-radius:6px;padding:4px 9px;direction:ltr}
+.work-link{display:inline-block;align-self:flex-start;margin-top:auto;border:1px solid #3a8865;background:#0c241d;color:var(--green);border-radius:6px;padding:10px 16px;font-family:inherit;font-size:.85rem;font-weight:bold;transition:.2s}
+.work-link:hover{background:#153c2c;box-shadow:0 0 12px #55f29a26;color:#a4ffd0}
+.work-link.primary{border-color:var(--green);background:#123c2b;color:#c9ffe2}
+@media(max-width:720px){.work-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header dir="ltr">
+  <div class="nav">
+    <a class="brand" href="index.html">theparsaz</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#timeline">Timeline</a>
+      <a href="index.html#music">Music</a>
+      <a class="active" href="portfolio.html">نمونه کار</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="page-head" id="top">
+    <div class="eyebrow ltr">// PORTFOLIO</div>
+    <h1>نمونه کار</h1>
+    <p class="lead">گزیده‌ای از کارهای theparsaz؛ از فروشگاه تجهیزات شبکه تا سایت شخصی.</p>
+    <div class="terminal-line ltr">root@theparsaz:~$ ls work/ <span class="cursor"></span></div>
+    <div class="hero-actions">
+      <a class="work-link primary" href="myweb.html">ورود به سایت جدید</a>
+      <a class="work-link" href="#works">مشاهده نمونه کارها</a>
+    </div>
+  </section>
+
+  <section id="works">
+    <h2 class="section-title ltr">// نمونه کارها</h2>
+    <div class="work-grid">
+      <article class="work-card">
+        <div class="work-head"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="work-title">work/shop — bash</span></div>
+        <h3>فروشگاه theparsaz</h3>
+        <p>سایت جدید theparsaz؛ فروشگاه اینترنتی تجهیزات شبکه شامل تستر کابل، کابل Cat6 و باکس کیستون.</p>
+        <div class="work-tags"><span class="work-tag">HTML</span><span class="work-tag">CSS</span></div>
+        <a class="work-link primary" href="myweb.html">مشاهده فروشگاه</a>
+      </article>
+      <article class="work-card">
+        <div class="work-head"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="work-title">work/theparsaz — bash</span></div>
+        <h3>سایت شخصی theparsaz</h3>
+        <p>سایت شخصی پارسا با ظاهر ترمینال؛ معرفی، تایم‌لاین، موسیقی مورد علاقه و راه‌های ارتباطی.</p>
+        <div class="work-tags"><span class="work-tag">HTML</span><span class="work-tag">CSS</span><span class="work-tag">JS</span></div>
+        <a class="work-link" href="index.html">مشاهده سایت</a>
+      </article>
+    </div>
+  </section>
+</main>
+<footer dir="ltr">root@theparsaz:~$ exit &nbsp; • &nbsp; © theparsaz</footer>
+</body>
+</html>
